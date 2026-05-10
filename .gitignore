@@ -1,0 +1,59 @@
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Python cache and local runtime files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Large datasets and generated training/evaluation artifacts
+dataset/
+weight/
+
+# Generated outputs: ignore by default, keep compact report-ready artifacts.
+output/*
+!output/all-result/
+output/all-result/*
+!output/all-result/ablation_baseline_config.json
+!output/yolo26n-base/
+output/yolo26n-base/*
+!output/yolo26n-base/metadata/
+output/yolo26n-base/metadata/*
+!output/yolo26n-base/metadata/ablation_baseline_config.json
+!output/yolo26n-ablation-comparison/
+output/yolo26n-ablation-comparison/*
+!output/yolo26n-ablation-comparison/plot/
+!output/yolo26n-ablation-comparison/plot/*.png
+!output/yolo26n-ablation-comparison/summary/
+!output/yolo26n-ablation-comparison/summary/paper_ready_ablation_summary.txt
+!output/yolo26n-ablation-comparison/table/
+!output/yolo26n-ablation-comparison/table/*.csv
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Archive/export folders and generated bundles
+zip/
+*.zip
+
+# Old or duplicated working copies
+code-old/
+code/agent*.md
+notebook/
+* copy.py
+
+# Reference/personal material not needed for the project commit
+ICRA20.pdf
+nafie/
+sems-vijueshmeria-Screenshot*.png
+
+# Intermediate report exports; keep the final v4 files visible.
+result/Screenshot*.png
+result/fig1-proposed-YOLO26-TD-Pedestrian-pipeline.png
+result/fig1-proposed-YOLO26-TD-Pedestrian-pipeline-v1.png
+result/seminar-yolo26-td-pedestrian-rinor-v2.*
+result/seminar-yolo26-td-pedestrian-rinor-v3.*
+result/*(1).pdf

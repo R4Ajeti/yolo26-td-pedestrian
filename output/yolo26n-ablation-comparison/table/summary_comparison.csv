@@ -1,0 +1,12 @@
+Metric,Baseline YOLO26n,YOLO26n + Similarity Filtering,YOLO26n + Temporal IoU,Best Method,Observation
+Precision,0.7880699088145897,0.6629559984956751,0.7746353081274189,Baseline YOLO26n,Baseline YOLO26n performs best for this detection-quality metric.
+Recall,0.3332262314044276,0.2831989204125566,0.3344150628152813,YOLO26n + Temporal IoU,YOLO26n + Temporal IoU performs best for this detection-quality metric.
+F1-score,0.46839645010500636,0.39686613535053356,0.467155905653179,Baseline YOLO26n,Baseline YOLO26n performs best for this detection-quality metric.
+mAP@50,0.24693390302346416,0.17464923126186607,0.24466391904160584,Baseline YOLO26n,Baseline YOLO26n performs best for this detection-quality metric.
+mAP@50:95,0.12212569986331141,0.08294493777892427,0.1211598824686168,Baseline YOLO26n,Baseline YOLO26n performs best for this detection-quality metric.
+Average IoU,0.7487668319734714,0.7338960061082667,0.7486958100361004,Baseline YOLO26n,Baseline YOLO26n performs best for this detection-quality metric.
+Average FPS,33.68713646486616,94.9438617781489,33.68713646486616,YOLO26n + Similarity Filtering,YOLO26n + Similarity Filtering has the highest throughput.
+Average latency (ms/frame),29.90856442396234,24.572796145503137,29.90856442396234,YOLO26n + Similarity Filtering,YOLO26n + Similarity Filtering has the lowest latency.
+Inference reduction (%),0.0,25.508521165475535,0.0,YOLO26n + Similarity Filtering,Similarity filtering should be the main source of inference reduction.
+Recovered detections,0.0,0.0,276.0,Informative only,Recovered detections measure the Temporal IoU recovery effect.
+Removed unstable detections,0.0,0.0,0.0,Informative only,Removed detections measure the Temporal IoU stability filter effect.

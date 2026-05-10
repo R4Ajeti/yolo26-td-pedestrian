@@ -1,0 +1,2 @@
+Introduction: problemi, motivimi dhe si do ta zgjidhim ne ate. Related work: disa punime qe nderlidhen me problemin e ne fund si eshte qasja jone me ndryshe. Analiza/eksperimentet...: Nen seksioni i pare eshte pjesa teorike bashke me dataset edhe pastaj rezultatet dhe krahasimi i mundshem. Conclusion: conclusion i yne, limitations, futu work
+qeis forme e boni te profi eliot

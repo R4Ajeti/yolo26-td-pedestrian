@@ -1,0 +1,32 @@
+{
+  "experiment_name": "baseline",
+  "model_path": "/Users/rinorajeti/Desktop/fshmn-master/cs60-upmsc/semester_2/seminar/weight/yolo26n-cocotext-v20-epoch-90-bs-15-size-640-weight_v7.pt",
+  "frame_dir": "/Users/rinorajeti/Desktop/fshmn-master/cs60-upmsc/semester_2/seminar/output/ch3_train/frame",
+  "ground_truth_label_dir": "/Users/rinorajeti/Desktop/fshmn-master/cs60-upmsc/semester_2/seminar/output/ch3_train/label",
+  "baseline_output_dir": "/Users/rinorajeti/Desktop/fshmn-master/cs60-upmsc/semester_2/seminar/output/yolo26n-base",
+  "similarity_output_dir": "/Users/rinorajeti/Desktop/fshmn-master/cs60-upmsc/semester_2/seminar/output/yolo26n-similarity",
+  "iou_output_dir": "/Users/rinorajeti/Desktop/fshmn-master/cs60-upmsc/semester_2/seminar/output/yolo26n-iou",
+  "confidence_threshold": 0.25,
+  "iou_threshold": 0.5,
+  "image_size": 640,
+  "similarity_method": "ssim",
+  "similarity_threshold": 0.93,
+  "pixel_difference_threshold": 0.05,
+  "feature_similarity_threshold": 0.9,
+  "temporal_iou_threshold": 0.3,
+  "recovered_confidence": 0.4,
+  "recovery_confidence_penalty": 0.3,
+  "unstable_removal_confidence_threshold": 0.2,
+  "enable_temporal_recovery": true,
+  "enable_unstable_removal": false,
+  "context_window": 3,
+  "max_videos": 5,
+  "selected_videos": [
+    "Video_10_1_1",
+    "Video_13_4_1",
+    "Video_16_3_2",
+    "Video_18_3_1",
+    "Video_19_5_1"
+  ],
+  "timestamp": "2026-05-10 22:00:26"
+}
